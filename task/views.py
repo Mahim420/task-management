@@ -11,3 +11,6 @@ def contact(request):
 
 def show_task(req):
     return HttpResponse("This is show Task page")
+
+def show_specific_task(req,id):
+    return HttpResponse(f"This is dynamic url pages {id}")
